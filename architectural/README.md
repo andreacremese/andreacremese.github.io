@@ -10,6 +10,9 @@ permalink: /architectural/
 A collection of strategic insights on foundational software architecture papers, analyzed from both technical and business perspectives.
 
 ## Pages
+### [Out of the Tar Pit](out-of-the-tar-pit.html)
+*Key insights: Essential vs accidental complexity, informal reasoning over testing alone, avoid and separate, power corrupts and the case for guardrails*
+
 ### [Go Interfaces: Thoughts on Composition Over Inheritance](go-interfaces.html)
 *Key insights: Implicit interface satisfaction as the deeper composition pattern, consumer-defined vs producer-defined interfaces, conditional advice based on ownership boundaries*
 

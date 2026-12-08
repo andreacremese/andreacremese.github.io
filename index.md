@@ -20,6 +20,9 @@ I explore how foundational CS principles translate to business outcomes. Expect 
 
 ## Latest pages
 
+**[Out of the Tar Pit – Dec 2026](architectural/out-of-the-tar-pit.html)**  
+*Moseley and Marks on essential vs accidental complexity—why testing alone is not enough, why "business logic" is narrower than we think, and why avoid and separate should be the first design objective*
+
 **[Your Agent Experience Feels Like a Videogame? Design It Like One – Jul 2026](ai/fsm_for_ai_experiences.html)**
 *When your agent experience adds interrupts and clarifications, it stops being a DAG. Finite state machines — borrowed from game design — offer a simpler model: current phase + event = outcome*
 
